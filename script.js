@@ -169,7 +169,7 @@ chiqar();
 let zarralar = document.createElement("div");
 zarralar.id = "zarralar";
 
-for (let i = 0; i < 90; i++) {
+for (let i = 0; i < (window.innerWidth < 700 ? 40 : 90); i++) {
   let z = document.createElement("span");
   z.style.left = Math.random() * 100 + "%";    
   z.style.width = z.style.height = 2 + Math.random() * 4 + "px"; 

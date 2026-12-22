@@ -563,3 +563,116 @@ h1::before {
     animation: none;
   }
 }
+
+* { -webkit-tap-highlight-color: transparent; }
+button, input { touch-action: manipulation; }
+
+@media (hover: none) {
+  .kino:hover { transform: none; box-shadow: none; }
+  .kino:active { transform: scale(0.97); }
+  button:hover { background: #4a0f18; }
+  button.faol:hover { background: #ff1f3d; }
+}
+
+@media (max-width: 700px) {
+
+  body { padding: 10px 12px 96px; }
+
+  h1 {
+    margin-top: 34px;
+    font-size: clamp(26px, 8.5vw, 40px);
+    letter-spacing: 1px;
+  }
+
+  input#qidiruv {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+  }
+
+  #tugmalar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin: 10px -12px 0;
+    padding: 10px 12px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding-left: 12px;
+    scrollbar-width: none;
+    background: #0b0306e6;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  #tugmalar::-webkit-scrollbar { display: none; }
+  #tugmalar button {
+    flex: 0 0 auto;
+    margin: 0;
+    padding: 9px 14px;
+    font-size: 14px;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+
+  #tasodifiy {
+    position: fixed;
+    left: 50%;
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 30;
+    margin: 0;
+    padding: 14px 24px;
+    font-size: 16px;
+    transform: translateX(-50%);
+    box-shadow: 0 6px 24px #000c, 0 0 20px #ff1f3d88;
+  }
+
+  #soni { margin: 8px 0 4px; font-size: 14px; }
+
+  #kinolar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .kino { width: auto; }
+  .kino img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+  }
+  .kino p { min-height: 40px; padding: 5px 6px; font-size: 12px; }
+
+  .yurak { top: 6px; right: 6px; padding: 8px 11px; font-size: 18px; }
+
+  #chiqish { top: 6px; right: 6px; padding: 6px 10px; font-size: 11px; }
+
+  #kirish { padding: 14px; }
+  #kirish form { padding: 26px 18px 20px; }
+  #kirish input { font-size: 16px; }
+
+  #tanlov {
+    width: 100%;
+    max-width: none;
+    margin: auto 0 0;
+    padding: 22px 16px calc(22px + env(safe-area-inset-bottom));
+    border-radius: 22px 22px 0 0;
+    animation: pastdan 0.3s ease-out;
+  }
+  #tanlovKarta { width: min(190px, 52vw); }
+}
+
+@keyframes pastdan {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (max-width: 360px) {
+  #kinolar { gap: 10px; }
+  .kino p { font-size: 11px; }
+}
